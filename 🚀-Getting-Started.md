@@ -1,5 +1,3 @@
-# 🚀 Getting Started
-
 1. Install the extension from [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=hverlin.mise-vscode#overview) or [Open VSX](https://open-vsx.org/extension/hverlin/mise-vscode)
 2. Open a project with a `mise.toml` file
 3. Access mise features through:
