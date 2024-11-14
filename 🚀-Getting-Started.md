@@ -5,4 +5,4 @@
     - Command palette (`Ctrl/Cmd + Shift + P`). Search for `Run Mise Task` or `Open Tool definition` or `Open Mise Task definition`
     - The status bar at the bottom of the window
 
-![mise-extension](https://github.com/user-attachments/assets/271ff5ba-2166-4d28-bf7b-99c8a670a137)
+![image](https://github.com/user-attachments/assets/623398f3-3e81-421b-967f-8ff1fa7d3423)
