@@ -1,1 +1,1 @@
-https://mise.jdx.dev/
+[VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=hverlin.mise-vscode) | [Open VSX Registry](https://open-vsx.org/extension/hverlin/mise-vscode) | https://mise.jdx.dev/
