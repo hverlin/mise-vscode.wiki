@@ -1,15 +1,19 @@
-List of extensions that can be configured to use tools from `mise`. 
-Extensions are automatically configured to use `mise shims`. You can disable this feature in the settings.
+List of extensions that can be automatically configured to use tools from `mise`.
 
 If you want to configure it manually, search for `Mise: Configure extension sdk path...` in the command palette.
+- By default, the extensions are automatically configured to use `mise shims`. You can disable this feature in the settings
+- If you want to share your `.vscode/settings.json` file with others, you can enable `configureExtensionsUseSymLinks`. This will create a folder in your `.vscode` directory with a symlink to the tools installed by `mise`.
 
-- [Python](https://marketplace.visualstudio.com/items?itemName=ms-python.python)
-- [Go](https://marketplace.visualstudio.com/items?itemName=golang.Go)
-- [Java](https://marketplace.visualstudio.com/items?itemName=oracle.oracle-java)
-- [Shellcheck](https://marketplace.visualstudio.com/items?itemName=timonwong.shellcheck)
-- [NodeJS](https://marketplace.visualstudio.com/items?itemName=ms-vscode.js-debug)
-- [Deno](https://marketplace.visualstudio.com/items?itemName=denoland.vscode-deno)
-- [Bun](https://marketplace.visualstudio.com/items?itemName=oven.bun-vscode)
-- [Ruff](https://marketplace.visualstudio.com/items?itemName=charliermarsh.ruff)
+| Extension                                                                              | Settings                                             | Comment |
+|----------------------------------------------------------------------------------------|------------------------------------------------------|---------|
+| [Python](https://marketplace.visualstudio.com/items?itemName=ms-python.python)         | `python.defaultInterpreterPath`                      |         |
+| [Go](https://marketplace.visualstudio.com/items?itemName=golang.Go)                    | `go.goroot`, `go.alternateTools`                     |         |
+| [Java](https://marketplace.visualstudio.com/items?itemName=oracle.oracle-java)         | `jdk.jdkhome`                                        |         |
+| [Shellcheck](https://marketplace.visualstudio.com/items?itemName=timonwong.shellcheck) | `shellcheck.executablePath`                          |         |
+| [NodeJS](https://marketplace.visualstudio.com/items?itemName=ms-vscode.js-debug)       | `debug.javascript.defaultRuntimeExecutable.pwa-node` |         |
+| [Deno](https://marketplace.visualstudio.com/items?itemName=denoland.vscode-deno)       | `deno.path`                                          |         |
+| [Bun](https://marketplace.visualstudio.com/items?itemName=oven.bun-vscode)             | `bun.runtime`                                        |         |
+| [Ruff](https://marketplace.visualstudio.com/items?itemName=charliermarsh.ruff)         | `ruff.path`                                          |         |
 
-If you would like to add one, you can open a PR that updates [src/utils/supportedExtensions.ts](https://github.com/hverlin/mise-vscode/blob/main/src/utils/supportedExtensions.ts)
+If you would like to add one, you can open a PR that
+updates [src/utils/supportedExtensions.ts](https://github.com/hverlin/mise-vscode/blob/main/src/utils/supportedExtensions.ts)
