@@ -15,5 +15,8 @@ If you want to configure it manually, search for `Mise: Configure extension sdk 
 | [Bun](https://marketplace.visualstudio.com/items?itemName=oven.bun-vscode)             | `bun.runtime`                                        |         |
 | [Ruff](https://marketplace.visualstudio.com/items?itemName=charliermarsh.ruff)         | `ruff.path`                                          |         |
 
+Extensions which have built-in support for `mise`:
+- [Ruby, with ruby-lsp](https://shopify.github.io/ruby-lsp/#version-manager-integrations) 
+
 If you would like to add one, you can open a PR that
 updates [src/utils/supportedExtensions.ts](https://github.com/hverlin/mise-vscode/blob/main/src/utils/supportedExtensions.ts)
