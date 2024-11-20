@@ -15,5 +15,5 @@ This extension adds the following code lens features:
 ### Code completion
 - Code completion is provided for `depends = ["task_name"]`
 
-### Navigation
+### Code navigation
 - Cmd/Ctrl+Click on an included file will open that file (example: `include = ["tasks.toml"`])
