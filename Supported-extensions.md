@@ -19,10 +19,13 @@ If you want to configure it manually, search for `Mise: Configure extension sdk 
 | [Ruff](https://marketplace.visualstudio.com/items?itemName=charliermarsh.ruff)            | `ruff.path`                                               |                             |
 | [php](https://marketplace.visualstudio.com/items?itemName=xdebug.php-debug), php built-in | `php.validate.executablePath`, `php.debug.executablePath` | Does not work with symlinks |
 | [julia](https://marketplace.visualstudio.com/items?itemName=julialang.language-julia)     | `julia.executablePath`                                    | Does not work with shims    |
+| [erlang](https://marketplace.visualstudio.com/items?itemName=pgourlain.erlang)            | `erlang.erlangPath`                                       | Does not work with shims    |
 
 Extensions which have built-in support for `mise`:
 
 - [Ruby, with ruby-lsp](https://shopify.github.io/ruby-lsp/#version-manager-integrations)
+- [Elixir](https://marketplace.visualstudio.com/items?itemName=JakeBecker.elixir-ls) will look for `mise` and install
+  the lsp server automatically
 
 If you would like to add one, you can open a PR that
 updates [src/utils/supportedExtensions.ts](https://github.com/hverlin/mise-vscode/blob/main/src/utils/supportedExtensions.ts)
