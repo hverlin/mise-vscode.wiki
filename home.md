@@ -3,5 +3,6 @@
 
 * [Getting Started](https://github.com/hverlin/mise-vscode/wiki/Getting-Started)
 * [mise.toml language support](https://github.com/hverlin/mise-vscode/wiki/mise.toml-language-support)
-* [Supported extensions](https://github.com/hverlin/mise-vscode/wiki/Supported-extensions)
 * [VSCode task integration](https://github.com/hverlin/mise-vscode/wiki/VSCode-task-integration)
+* [Settings](https://github.com/hverlin/mise-vscode/wiki/Settings)
+* [Supported extensions](https://github.com/hverlin/mise-vscode/wiki/Supported-extensions)
