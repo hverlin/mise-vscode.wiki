@@ -1,5 +1,3 @@
-# Extension Settings
-
 You can configure the extension behavior through Visual Studio Code settings.
 To access the settings:
 1. Open the Command Palette (`Ctrl+Shift+P` / `Cmd+Shift+P`)
