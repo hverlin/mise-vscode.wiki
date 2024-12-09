@@ -1,9 +1,12 @@
 ### Syntax Highlighting for TOML
-This extension does not provide syntax highlighting for TOML.
-To get syntax highlighting, you can use [Even Better TOML](https://marketplace.visualstudio.com/items?itemName=tamasfe.even-better-toml)
+[Even Better TOML](https://marketplace.visualstudio.com/items?itemName=tamasfe.even-better-toml) is automatically installed as a dependency to handle syntax highlighting for TOML files.
+
+`mise-vscode` provides syntax highlighting for `tera` used for [templating](https://mise.jdx.dev/templates.html) in `mise.toml` files
+
+![image](https://github.com/user-attachments/assets/8654329a-1f8d-4d06-98af-064c8e4c622d)
 
 ### Code completion
-If you are using `even-better-toml`, this extension will [provide two JSON schemas](https://marketplace.visualstudio.com/items?itemName=tamasfe.even-better-toml#completion-and-validation-with-json-schema) for code completion
+This extension will [provide two JSON schemas](https://marketplace.visualstudio.com/items?itemName=tamasfe.even-better-toml#completion-and-validation-with-json-schema) for code completion
 - In `mise.*toml` files, it will use https://mise.jdx.dev/schema/mise.json
 - In `task[s]?.toml` files, a partial schema with only code completion for tasks is provided
 
