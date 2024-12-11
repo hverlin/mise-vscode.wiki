@@ -1,10 +1,4 @@
 [![VS Code Marketplace](https://img.shields.io/visual-studio-marketplace/v/hverlin.mise-vscode)](https://marketplace.visualstudio.com/items?itemName=hverlin.mise-vscode)
 [![Open VSX](https://img.shields.io/open-vsx/v/hverlin/mise-vscode)](https://open-vsx.org/extension/hverlin/mise-vscode)
 
-- [Getting Started](https://github.com/hverlin/mise-vscode/wiki/Getting-Started)
-- [mise.toml language support](https://github.com/hverlin/mise-vscode/wiki/mise.toml-language-support)
-- [Tasks](https://github.com/hverlin/mise-vscode/wiki/Tasks)
-- [Tools](https://github.com/hverlin/mise-vscode/wiki/Tools)
-- [Environment variables](https://github.com/hverlin/mise-vscode/wiki/Environment-variables)
-- [Supported extensions](https://github.com/hverlin/mise-vscode/wiki/Supported-extensions)
-- [Settings](https://github.com/hverlin/mise-vscode/wiki/Settings)
+Moved to https://hverlin.github.io/mise-vscode/
